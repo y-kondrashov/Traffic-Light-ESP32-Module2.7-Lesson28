@@ -1,4 +1,5 @@
 # Світлофор на ESP32
+<img width="489" height="663" alt="image" src="https://github.com/user-attachments/assets/e58bb673-9581-46e1-967b-97401837236e" />
 
 Навчальний проєкт на Arduino framework для ESP32-S3. Програма керує трьома світлодіодами світлофора, перемикає фази без затримок `delay()` та виводить стан у Serial Monitor.
 
